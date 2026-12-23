@@ -1,0 +1,12 @@
+{
+  "name": "payment-checkout-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab project: payment checkout with fictional mock provider — signed webhooks, idempotency, refunds, reconciliation. Synthetic data only.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/run-tests.js"
+  },
+  "engines": { "node": ">=18" }
+}
